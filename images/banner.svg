@@ -1,0 +1,52 @@
+<svg width="1280px" height="550px" viewBox="0 0 1280 550" version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+    <title>C1D7844F-D59F-4845-892F-53B6ED9984A7</title>
+    <defs>
+        <polygon id="path-1" points="1.42108547e-13 0.205761317 1280 0 1280 550 -2.84217094e-13 549.794239"/>
+        <linearGradient x1="50%" y1="0%" x2="50%" y2="100%" id="linearGradient-3">
+            <stop stop-color="#05608F" offset="0%"/>
+            <stop stop-color="#05608F" stop-opacity="0" offset="100%"/>
+        </linearGradient>
+        <linearGradient x1="100%" y1="47.774796%" x2="0%" y2="52.225204%" id="linearGradient-4">
+            <stop stop-color="#00A1D6" offset="0%"/>
+            <stop stop-color="#0068AC" offset="100%"/>
+        </linearGradient>
+        <linearGradient x1="50%" y1="0%" x2="50%" y2="100%" id="linearGradient-5">
+            <stop stop-color="#0089C8" offset="0%"/>
+            <stop stop-color="#00446E" offset="100%"/>
+        </linearGradient>
+        <linearGradient x1="50%" y1="0.271853885%" x2="50%" y2="100%" id="linearGradient-6">
+            <stop stop-color="#002434" offset="0%"/>
+            <stop stop-color="#0A6F9C" offset="100%"/>
+        </linearGradient>
+        <linearGradient x1="50%" y1="0.271853885%" x2="50%" y2="100%" id="linearGradient-7">
+            <stop stop-color="#002434" offset="0%"/>
+            <stop stop-color="#0A6F9C" offset="100%"/>
+        </linearGradient>
+    </defs>
+    <g id="Page-1" stroke="none" stroke-width="1" fill="none" fill-rule="evenodd">
+        <g id="altenative-large" transform="translate(0.000000, -70.000000)">
+            <g id="icon-/-banner" transform="translate(0.000000, 70.000000)">
+                <mask id="mask-2" fill="white">
+                    <use xlink:href="#path-1"/>
+                </mask>
+                <g id="Mask-Copy"/>
+                <g id="artwork" mask="url(#mask-2)">
+                    <g transform="translate(-91.000000, 0.000000)">
+                        <rect id="fade" fill="url(#linearGradient-3)" x="91" y="358" width="1280" height="151"/>
+                        <g id="Group" stroke-width="1" fill="none">
+                            <g id="banner" transform="translate(1.000000, 0.000000)">
+                                <polygon id="gradient-/-top" fill="url(#linearGradient-4)" points="-5.67592078e-13 0 1704.13832 0 1704.13832 359.504849 -5.67639396e-13 359.504849"/>
+                                <polygon id="gradient-/-bottom" fill="url(#linearGradient-4)" points="-7.56852528e-13 0 1704.13832 0 1704.13832 359.504849 0 359.504849"/>
+                                <path d="M-6.0543155e-13,359.504849 C-6.0543155e-13,305.123785 -6.0543155e-13,264.089734 -6.0543155e-13,236.402698 C510.25502,359.329175 738.194987,93.967006 1007.83805,93.967006 C1277.48111,93.967006 1531.06177,79.0695301 1704.13832,50.9298536 C1704.13832,74.7635332 1704.13832,177.621865 1704.13832,359.504849 L-6.0543155e-13,359.504849 Z" id="curve-/-right" fill="url(#linearGradient-5)" opacity="0.75"/>
+                                <path d="M0,359.504849 C0,202.227093 0,222.21044 0,177.273938 C106.508645,177.273938 167.329391,134.814318 420.653774,131.744412 C650.537943,128.958566 1632.39927,222.546525 1704.13832,232.881485 C1704.13832,256.56136 1704.13832,298.769147 1704.13832,359.504849 C608.962624,359.504849 40.9165191,359.504849 0,359.504849 Z" id="curve-/-left" fill="url(#linearGradient-6)" opacity="0.25"/>
+                            </g>
+                            <g id="banner" transform="translate(852.500000, 180.500000) scale(-1, 1) translate(-852.500000, -180.500000) " fill="url(#linearGradient-7)" opacity="0.25">
+                                <path d="M0,360 C0,183.06572 0,63.2399094 0,0.522567438 C36.2715543,0.522567438 160.284092,0.477741099 372.037614,0.388088421 C666.199728,182.338234 1175.69114,35.1798066 1704.43036,0.629696582 C1704.43036,50.2042769 1704.43036,170.039226 1704.43036,360.134545 L0,360 Z" id="curve-/-left"/>
+                            </g>
+                        </g>
+                    </g>
+                </g>
+            </g>
+        </g>
+    </g>
+</svg>
